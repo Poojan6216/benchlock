@@ -18,3 +18,8 @@ htmlcov/
 # Tier 2 needs a local copy of the eval dataset; it is reconstructed from
 # bench/real/pool-manifest.json and never committed (Hard Rule 9).
 data/
+
+# Private planning: the build spec and the research behind it stay off git.
+/BUILD_SPEC*.md
+/research_notes/
+/reports/
